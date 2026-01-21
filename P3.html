@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Password Visibility Toggle</h1>
+    <h3>Enter your password:</h3>
+    <input type = "password" id = "pwdinp" placeholder="here:">
+    <input type = "checkbox" onclick="togglepwd()">Show/Hide Password</input>
+</body>
+<script>
+        function togglepwd(){
+            var pwdField = document.getElementById("pwdinp");
+            if(pwdField.type === "password"){
+                pwdField.type = "text";
+            } else {
+                pwdField.type = "password";
+            }
+        }
+    </script>
+</html>

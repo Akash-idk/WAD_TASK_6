@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick = "displaydate()" >Display Date</button>
+    <input type="text" id="datebox">
+    <button onclick = "checkfac()" >Check Factorial</button>
+    <button onclick = "cleararea()" >Clear Area</button>
+</body>
+<script>
+    function displaydate(){
+        document.getElementById("datebox").value = Date();
+    }
+    function checkfac(){
+        var num = prompt("Enter a number to find its factorial:");
+        var factorial = 1;
+        if(num < 0){
+            alert("Factorial is not defined for negative numbers.");
+            return;
+        }
+        if(num == 0 || num == 1){
+            alert("The factorial of " + num + " is 1");
+            return;
+        }
+        for(var i = 1 ; i <= num ; i++){
+            factorial = factorial * i;
+        }
+        alert("The factorial of " + num + " is " + factorial);
+    }
+
+    function cleararea(){
+        document.getElementById("datebox").value = "";
+    }
+</script>
+</html>
